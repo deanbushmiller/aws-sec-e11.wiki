@@ -14,7 +14,7 @@ Welcome to the aws-sec-e11 wiki!
 * WEB1 server - Moodle bitnami latest version 
 >>t2.small
 * WEB2 server - IIS  Windows Server 2012r2-24x7 Supported by Cognosys
->> t2.medium
+>> t2.medium ( this will go slow and cost less)
 * GUAC server - base Ubuntu 24
 > Install from https://github.com/itiligent/Guacamole-Installer
 * `wget https://raw.githubusercontent.com/itiligent/Guacamole-Install/main/1-setup.sh && chmod +x 1-setup.sh && ./1-setup.sh`
