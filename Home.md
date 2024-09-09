@@ -18,3 +18,18 @@ Welcome to the aws-sec-e11 wiki!
 * GUAC server - base Ubuntu 24
 > Install from https://github.com/itiligent/Guacamole-Installer
 * `wget https://raw.githubusercontent.com/itiligent/Guacamole-Install/main/1-setup.sh && chmod +x 1-setup.sh && ./1-setup.sh`
+
+### Installation Configuration GUAC server
+You need your Public IPv4 DNS name from EC2
+YES for REVERSE proxy and TOTP
+
+### Graphical GUAC configuration
+> You will need:
+>> view SSH key WEB
+>> Ip addresses of both WEB
+>> user names: NIX = bitnami WIN = Administrator
+>> Password: WIN is revealed by EC2 check instance, click Connect | RDP Client tab | get password requires uploading web2 key file
+
+
+
+
