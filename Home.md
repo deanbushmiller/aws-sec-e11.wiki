@@ -15,4 +15,4 @@ Welcome to the aws-sec-e11 wiki!
 * WEB server - 
 * GUAC server - base Ubuntu 24
 > Install from https://github.com/itiligent/Guacamole-Installer
-``wget https://raw.githubusercontent.com/itiligent/Guacamole-Install/main/1-setup.sh && chmod +x 1-setup.sh && ./1-setup.sh
+``wget https://raw.githubusercontent.com/itiligent/Guacamole-Install/main/1-setup.sh && chmod +x 1-setup.sh && ./1-setup.sh``
