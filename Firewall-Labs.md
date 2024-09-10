@@ -29,6 +29,10 @@
 1. Go back to step 6 and add another rule to staefulrulegroup
 > drop tcp any any -> any any (msg:"GeoIP is GB, UK"; geoip:any,GB; sid:55555555; rev:1;)
 5. on Geotargetly site click GO again
+6. you can build your own rules using same as above with 2 letter country codes and http://www.geonames.org/countries/
+## new DNS rules for blocking
+> for details https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall-managed-domain-lists.html
+
 
 ## If you choose not to do part 2 right ways follow clean up
 ## After class do part 2 of the lab
