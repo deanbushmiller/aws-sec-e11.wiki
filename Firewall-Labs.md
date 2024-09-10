@@ -14,7 +14,13 @@
 
 
 
-# New lab prebuilt
+# firewall lab prebuilt
 1. https://aws.amazon.com/blogs/security/hands-on-walkthrough-of-the-aws-network-firewall-flexible-rules-engine/
-1. Do not download file point to:
-1. 
+1. Do not download zip file in step 1. 
+> You can use this one https://github.com/deanbushmiller/aws-sec-e11/blob/main/Labfiles/AWS-Network-Firewall-demo.yaml
+1. you must still download
+## wrong step info:
+1. AT "To view the firewall’s alert logs"
+1. select Log | Log insights ( NOT select Insights)
+1. if you choose not to do part 2 right ways follow clean up
+## After class do part 2 of the lab
