@@ -22,5 +22,11 @@
 ## wrong step info:
 1. AT "To view the firewall’s alert logs"
 1. select Log | Log insights ( NOT select Insights)
+## new rules for GeoIP blocking
+1. for testing use https://geotargetly.com/geo-browse
+1. As long as you are not in Great Britain this will work
+1. Go back to step 6 and add another rule to staefulrulegroup
+> drop tcp any any -> any any (msg:"GeoIP is GB, UK"; geoip:any,GB; sid:55555555; rev:1;)
+
 ## If you choose not to do part 2 right ways follow clean up
 ## After class do part 2 of the lab
