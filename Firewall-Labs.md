@@ -24,9 +24,11 @@
 1. select Log | Log insights ( NOT select Insights)
 ## new rules for GeoIP blocking
 1. for testing use https://geotargetly.com/geo-browse
+1. Copy the FQDN into the web page and choose United Kingdom from list of locations
 1. As long as you are not in Great Britain this will work
 1. Go back to step 6 and add another rule to staefulrulegroup
 > drop tcp any any -> any any (msg:"GeoIP is GB, UK"; geoip:any,GB; sid:55555555; rev:1;)
+5. on Geotargetly site click GO again
 
 ## If you choose not to do part 2 right ways follow clean up
 ## After class do part 2 of the lab
