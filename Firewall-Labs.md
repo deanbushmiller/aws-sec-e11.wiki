@@ -32,7 +32,18 @@
 6. you can build your own rules using same as above with 2 letter country codes and http://www.geonames.org/countries/
 ## new DNS rules for blocking
 > for details https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall-managed-domain-lists.html
-
+> if you can ping the test server and get resolve of 1.2.3.4 you have access to a BAD test server
+1. Open EC2 webserver console and ping controldomain1.botnetlist.firewall.route53resolver.us-east-1.amazonaws.com
+1. Go to VPC Dashboard | DNS firewall rules | Rules group
+1. Add new rule group | name  = Naughty list | Add new rule group
+1. In Naughty list click Add rule
+1. Name each Naughty #, where you increment name by one
+1. Add AWS managed domain list, choose each from list
+1. Action BLOCK | add rule
+1. Repeat for all 4 lists
+1. From the main rules group listing for Naughty list | choose the associate, VPCs tab below
+1. on left click associate VPC | Choose your Firewall VPC from drop down
+1. repeat ping from above
 
 ## If you choose not to do part 2 right ways follow clean up
 ## After class do part 2 of the lab
