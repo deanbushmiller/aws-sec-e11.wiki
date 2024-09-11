@@ -72,9 +72,9 @@
 > EXTRAS: Install History Recorded Storage feature [y/n] [default n]: n
 
 ### Reverse Proxy & front end options:
-> FRONT END: Protect Guacamole behind Nginx reverse proxy [y/n]? [default n]: y
-> FRONT END: Enter proxy LOCAL DNS name? [Enter to use default]: 
-> FRONT END: Add self signed TLS support to Nginx? [y/n]? (choose 'n' for Let's Encrypt)[default n]: Y
+>> FRONT END: Protect Guacamole behind Nginx reverse proxy [y/n]? [default n]: y
+>> FRONT END: Enter proxy LOCAL DNS name? [Enter to use default]: 
+>> FRONT END: Add self signed TLS support to Nginx? [y/n]? (choose 'n' for Let's Encrypt)[default n]: Y
 
 
 ### Graphical GUAC configuration
