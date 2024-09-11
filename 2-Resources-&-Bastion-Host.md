@@ -48,7 +48,8 @@
 > check instance | click connect
 >> in EC2 Instance Connect tab | click connect
 >> this will give you SSH terminal
-     wget https://raw.githubusercontent.com/itiligent/Guacamole-Install/main/1-setup.sh && chmod +x 1-setup.sh && ./1-setup.sh
+* watch line wraps below is one command
+*    wget https://raw.githubusercontent.com/itiligent/Guacamole-Install/main/1-setup.sh && chmod +x 1-setup.sh && ./1-setup.sh
 
 ### Installation Configuration GUAC server
 You need your Public IPv4 DNS name from EC2
