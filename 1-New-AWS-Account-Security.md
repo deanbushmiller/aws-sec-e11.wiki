@@ -22,6 +22,8 @@
 >> I user 1password MFA, you might only have Google Authenticator app
 ## Build MFA for LabRootUser & LabAdminUser
 ## Test all logins
+## For every lab always confirm your region is the same
+* this breaks most labs
 
 
 
