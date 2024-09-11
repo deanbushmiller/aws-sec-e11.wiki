@@ -56,22 +56,22 @@
 * Use the name from above to configure LOCAL DNS SUFFIX
 > compute-1.amazonaws.com
 
-* MySQL setup options:
+### MySQL setup options:
 > SQL: Install MySQL locally? (For a REMOTE MySQL server select 'n') [y/n] [default y]: y
 > SQL: Apply MySQL secure installation settings to LOCAL db? [y/n] [default y]: y
 > SQL: Enter localhost's MySQL ROOT password: 
 > SQL: Enter localhost's MySQL guacamole_user password: 
 > SQL: Enter email address for SQL backup messages [Enter to skip]: 
 
-* Guacamole authentication extension options:
+### Guacamole authentication extension options:
 > AUTH: Install TOTP? (choose 'n' if you want Duo) [y/n]? [default n]: y
 > AUTH: Install LDAP? [y/n] [default n]: n
 
-* Guacamole console optional extras:
+### Guacamole console optional extras:
 > EXTRAS: Install Quick Connect feature? [y/n] [default n]: n
 > EXTRAS: Install History Recorded Storage feature [y/n] [default n]: n
 
-* Reverse Proxy & front end options:
+### Reverse Proxy & front end options:
 > FRONT END: Protect Guacamole behind Nginx reverse proxy [y/n]? [default n]: y
 > FRONT END: Enter proxy LOCAL DNS name? [Enter to use default]: 
 > FRONT END: Add self signed TLS support to Nginx? [y/n]? (choose 'n' for Let's Encrypt)[default n]: Y
