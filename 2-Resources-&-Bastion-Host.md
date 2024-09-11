@@ -14,17 +14,34 @@
 ## Authentication
 
 ### Prerequisite 
-
-* 3 different SSH keys named: WEB1 WEB2 GUAC
-* default VPC
-* Build Firewall Rules with open ports (to start) 0.0.0.0/0 80, 443, 22, 3389
+* Phone with authenticator app or password manager capable of TOTP
+### EC2
+* Create 3 SSH keys (you will copy the text of these keys to the interface)
+>> Names: GuacUbn, WebLin, WebWin
+>> Choose defaults: RSA / pem or putty
+* Create 1 Security group LABsg
+	open 0.0.0.0/0 22,80,443,3389
 
 ### EC2 host (you do not care about front end configuration)
-* WEB1 server - Moodle bitnami latest version 
->>t2.small
-* WEB2 server - IIS  Windows Server 2012r2-24x7 Supported by Cognosys
->> t2.medium ( this will go slow and cost less)
-* GUAC server - base Ubuntu 24
+* Deploy server Guac-Ubn
+>> Search
+>>> ubuntu-pro-server/images/hvm-ssd-gp3/ubuntu-noble-24.04-amd64-pro-server-20240423
+>>> community Verified provider
+>> t2.small ( you need 2CPU/2GIG)
+>> Choose matching SSH key & Security group LABsg
+* Deploy server WebLin
+>> Search
+>>> WordPress Certified by Bitnami
+>> Subscribe | Launch
+>> t3a.small
+>> Choose matching SSH key & Security group LABsg
+* Deploy server WebWin
+>> Search
+>>> Top WordPress Tips On Windows Server 2012r2 
+>> Subscribe | Launch
+>> t3.small
+* Test both WEB DNS resolution using Public ipv4 DNS name from ec2 dashboard = working
+
 > Install from https://github.com/itiligent/Guacamole-Installer
 * `wget https://raw.githubusercontent.com/itiligent/Guacamole-Install/main/1-setup.sh && chmod +x 1-setup.sh && ./1-setup.sh`
 
