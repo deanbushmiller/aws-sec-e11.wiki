@@ -50,9 +50,31 @@
 >> this will give you SSH terminal
 * watch line wraps below is one command
 *    wget https://raw.githubusercontent.com/itiligent/Guacamole-Install/main/1-setup.sh && chmod +x 1-setup.sh && ./1-setup.sh
-
 ### Installation Configuration GUAC server
-You need your Public IPv4 DNS name from EC2
+* Use the name from above to configure Linux host name ( left of First FQDN dot)
+> ec2-#-#-#-#
+* Use the name from above to configure LOCAL DNS SUFFIX
+> compute-1.amazonaws.com
+
+* MySQL setup options:
+> SQL: Install MySQL locally? (For a REMOTE MySQL server select 'n') [y/n] [default y]: y
+> SQL: Apply MySQL secure installation settings to LOCAL db? [y/n] [default y]: y
+> SQL: Enter localhost's MySQL ROOT password: 
+> SQL: Enter localhost's MySQL guacamole_user password: 
+> SQL: Enter email address for SQL backup messages [Enter to skip]: 
+
+* Guacamole authentication extension options:
+> AUTH: Install TOTP? (choose 'n' if you want Duo) [y/n]? [default n]: y
+> AUTH: Install LDAP? [y/n] [default n]: n
+
+* Guacamole console optional extras:
+> EXTRAS: Install Quick Connect feature? [y/n] [default n]: n
+> EXTRAS: Install History Recorded Storage feature [y/n] [default n]: n
+
+* Reverse Proxy & front end options:
+> FRONT END: Protect Guacamole behind Nginx reverse proxy [y/n]? [default n]: y
+> FRONT END: Enter proxy LOCAL DNS name? [Enter to use default]: 
+> FRONT END: Add self signed TLS support to Nginx? [y/n]? (choose 'n' for Let's Encrypt)[default n]: Y
 
 
 ### Graphical GUAC configuration
