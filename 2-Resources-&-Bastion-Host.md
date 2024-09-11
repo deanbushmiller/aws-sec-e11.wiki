@@ -49,7 +49,7 @@
 >> in EC2 Instance Connect tab | click connect
 >> this will give you SSH terminal
 * watch line wraps below is one command
-*    wget https://raw.githubusercontent.com/itiligent/Guacamole-Install/main/1-setup.sh && chmod +x 1-setup.sh && ./1-setup.sh
+* wget https://raw.githubusercontent.com/itiligent/Guacamole-Install/main/1-setup.sh && chmod +x 1-setup.sh && ./1-setup.sh
 ### Installation Configuration GUAC server
 * Use the name from above to configure Linux host name ( left of First FQDN dot)
 > ec2-#-#-#-#
