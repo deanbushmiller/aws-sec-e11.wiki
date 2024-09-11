@@ -76,7 +76,14 @@
 * FRONT END: Enter proxy LOCAL DNS name? [Enter to use default]: 
 * FRONT END: Add self signed TLS support to Nginx? [y/n]? (choose 'n' for Let's Encrypt)[default n]: Y
 
-### Graphical GUAC configuration
+### Copy your configurations
+* Normally, you would have a true FDQN and not worry about self-signed certificates
+* you only need
+> Self signed certificate configured for Nginx 
+> https://#######.compute-1.amazonaws.com  - login user/pass: guacadmin/guacadmin
+
+
+## Graphical GUAC configuration
 > You will need:
 >> view SSH key WEB
 >> Ip addresses of both WEB
