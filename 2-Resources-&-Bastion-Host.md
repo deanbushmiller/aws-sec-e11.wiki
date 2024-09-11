@@ -22,7 +22,7 @@
 * Create 1 Security group LABsg
 	open 0.0.0.0/0 22,80,443,3389
 
-### EC2 host (you do not care about front end configuration)
+### EC2 host
 * Deploy server Guac-Ubn
 >> Search
 >>> ubuntu-pro-server/images/hvm-ssd-gp3/ubuntu-noble-24.04-amd64-pro-server-20240423
@@ -41,13 +41,18 @@
 >> Subscribe | Launch
 >> t3.small
 * Test both WEB DNS resolution using Public ipv4 DNS name from ec2 dashboard = working
-
-> Install from https://github.com/itiligent/Guacamole-Installer
-* `wget https://raw.githubusercontent.com/itiligent/Guacamole-Install/main/1-setup.sh && chmod +x 1-setup.sh && ./1-setup.sh`
+* You do not care about front end configuration for web servers
+* Configure Guac-Ubn
+> Must copy public FQDN host name from EC2 
+>> looks like ec2-#-#-#-#.compute-1.amazonaws.com
+> check instance | click connect
+>> in EC2 Instance Connect tab | click connect
+>> this will give you SSH terminal
+>> `wget https://raw.githubusercontent.com/itiligent/Guacamole-Install/main/1-setup.sh && chmod +x 1-setup.sh && ./1-setup.sh`
 
 ### Installation Configuration GUAC server
 You need your Public IPv4 DNS name from EC2
-YES for REVERSE proxy and TOTP
+
 
 ### Graphical GUAC configuration
 > You will need:
