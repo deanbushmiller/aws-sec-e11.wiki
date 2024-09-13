@@ -91,4 +91,5 @@
 > Password: WIN is revealed by EC2 check instance, click Connect | RDP Client tab | get password requires uploading web2 key file
 
 
-
+## At this point you might start wrecking you setup
+* Former2 is a good tool to pull your infrastructure into a cloud formation template
