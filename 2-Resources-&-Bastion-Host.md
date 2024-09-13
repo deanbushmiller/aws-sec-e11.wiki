@@ -25,7 +25,7 @@
 ### EC2 host
 * Deploy server Guac-Ubn
 >> Search
->>> ubuntu-pro-server/images/hvm-ssd-gp3/ubuntu-noble-24.04-amd64-pro-server-20240423
+>>> ubuntu 24.04 amd 64-pro-server
 >>> community Verified provider
 >> t2.small ( you need 2CPU/2GIG)
 >> Choose matching SSH key & Security group LABsg
