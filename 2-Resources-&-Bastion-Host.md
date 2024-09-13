@@ -79,16 +79,16 @@
 ### Copy your configurations
 * Normally, you would have a true FDQN and not worry about self-signed certificates
 * you only need
-> Self signed certificate configured for Nginx 
-> https://#######.compute-1.amazonaws.com  - login user/pass: guacadmin/guacadmin
+* Self signed certificate configured for Nginx 
+* https://#######.compute-1.amazonaws.com  - login user/pass: guacadmin/guacadmin
 
 
 ## Graphical GUAC configuration
-> You will need:
->> view SSH key WEB
->> Ip addresses of both WEB
->> user names: NIX = bitnami WIN = Administrator
->> Password: WIN is revealed by EC2 check instance, click Connect | RDP Client tab | get password requires uploading web2 key file
+* You will need:
+> view SSH key WEB
+> Ip addresses of both WEB
+> user names: NIX = bitnami WIN = Administrator
+> Password: WIN is revealed by EC2 check instance, click Connect | RDP Client tab | get password requires uploading web2 key file
 
 
 
