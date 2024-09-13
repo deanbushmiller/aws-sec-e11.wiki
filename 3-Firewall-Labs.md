@@ -1,24 +1,26 @@
-# Add new security groups with no rules
-* Names Bastion-Admin & WebSecurityGroup
-* Bastion-Admin rules
->> inbound
+# Add new rules to security group LAbSecGrp
+>> Collect the IP address of GuacUbn
+>> inbound keep
 >>> HTTP & HTTPS ::/0 & 0.0.0.0/0 (allow all web traffic to ipv4 and ipv6)
->>> SSH only from my IP (This is JIC we blow it up and need access)
->>> Allow All 52.14.61.158/32
->>> Allow All 52.14.61.158/32
->> outbound
->>> allow all from my IP
->>> allow all from WebSecurityGroup
-* WebSecurityGroup rules
->> inbound
+>> inbound change
+>>> Allow (only GuacUbn IP address to SSH & RDP) 
+>>> Allow All from custom "my IP"
+>> outbound keep
+
+## Test
+* ONLY IF you configured TOTP
+* In Q&A send instructor IP address of your test Guac server
+## Copy security group ( new name GuacSecGrp) 
+## Set rules HTTP & HTTPS to custom "myIP"
+* this is bad in real world - Why?
+## Move Guac server to new group
+* In Q&A send instructor IP address of your test Guac server - type Restest
 
 
+## Firewall lab to add geo filtering
+* original lab is here
+* https://aws.amazon.com/blogs/security/hands-on-walkthrough-of-the-aws-network-firewall-flexible-rules-engine/
 
-# firewall lab prebuilt
-1. https://aws.amazon.com/blogs/security/hands-on-walkthrough-of-the-aws-network-firewall-flexible-rules-engine/
-1. Do not download zip file in step 1. 
-> You can use this one https://github.com/deanbushmiller/aws-sec-e11/blob/main/Labfiles/AWS-Network-Firewall-demo.yaml
-> You must still download and upload
 ## wrong step info:
 1. AT "To view the firewall’s alert logs"
 1. select Log | Log insights ( NOT select Insights)
