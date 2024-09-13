@@ -20,6 +20,7 @@
 ## Firewall lab to add geo filtering
 * original lab is here
 * https://aws.amazon.com/blogs/security/hands-on-walkthrough-of-the-aws-network-firewall-flexible-rules-engine/
+* From time of upload to completing creation is a 5 minute wait
 
 ## wrong step info:
 1. AT "To view the firewall’s alert logs"
@@ -47,5 +48,4 @@
 1. on left click associate VPC | Choose your Firewall VPC from drop down
 1. repeat ping from above
 
-## If you choose not to do part 2 right ways follow clean up
-## After class do part 2 of the lab
+## you must delete your stack for next lab to work
