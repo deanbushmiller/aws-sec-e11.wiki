@@ -23,15 +23,14 @@
 ## THREAT #2 Misconfiguration
 * Concept: Misconfiguration and Inadequate Change Control - The Dow Jones Watchlist database was deployed in AWS without password protection no one verify this database configuration. Actor: An authorized 3rd party vendor for Dow Jones failed to password protect an AWS-hosted Elasticsearch database belonging to Dow Jones.
 * Threat / Vulnerability: 
-* 	CVE: NONE
 * 	CWE: 16 (not specific enough)
 * Company: Dow Jones
 * Link: https://techcrunch.com/2019/02/27/dow-jones-watchlist-leak/
 
-### SOLUTION #2: Change control practices, Baseline configuration, best practices. Can you test for these flaws across entire environment? 
+### SOLUTION #2: Change control practices, baseline configuration, best practices. Can you test for these flaws across entire environment? 
 * Link:
-* https://aws.amazon.com/config/
-* https://aws.amazon.com/inspector/
+> * https://aws.amazon.com/config/
+> * https://aws.amazon.com/inspector/
 * Prerequisites: Understanding https://aws.amazon.com/architecture/
 * Demonstration: 
 * Deployment: 
