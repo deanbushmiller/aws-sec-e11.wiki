@@ -14,3 +14,9 @@
 * Attack Detail: Former engineer of AWS with insider knowledge on platform vulnerabilities gained credentials from a misconfigured web application to extract sensitive information from protected cloud folders.
 * Impact: Cloud access to 106 million records were exfiltrated.
 * Link: https://krebsonsecurity.com/tag/capital-one-breach/
+### SOLUTION #1: User authentication, authorization, multi-factor authentication, and activity monitoring
+* Link: https://aws.amazon.com/iam/features/mfa/
+* Prerequisites: phone / fido 
+* Demonstration: 
+* Deployment: 
+* Execution - Process: 
