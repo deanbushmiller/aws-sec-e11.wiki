@@ -63,15 +63,13 @@
 * 	Link:https://www.osradar.com/tesla-cloud-account-data-breached/ 
 
 ###  SOLUTION #4: 
-* Link
-* https://aws.amazon.com/kms/
-* https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingEncryption.html
-* Alternate solution: Bottlerocket = with admin container is an Amazon Linux container image that contains utilities for troubleshooting and debugging Bottlerocket and runs with elevated privileges.
-* Prerequisites: 
-* Demonstration: 
-* Deployment: 
-* Execution - Process: 
-
+* Which is best for Tesla? (Read and vote next)
+* AWS Systems Manager Parameter Store
+> https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html
+* Secrets Manager
+> https://aws.amazon.com/secrets-manager/
+* Key Management Service
+> https://aws.amazon.com/kms/ 
 
 ##  THREAT #5: DOS
 * Concept: Page # 14
