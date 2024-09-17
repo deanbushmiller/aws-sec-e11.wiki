@@ -115,9 +115,9 @@ Threat / Vulnerability: Avalibility DDOS-network or application
 ##  THREAT #--: 
 * Concept: Page #
 * Threat / Vulnerability: 
-*	CWE:
+* CWE:
 > https://cwe.mitre.org/find/index.html
-*       CCM:
+* CCM:
 > https://docs.google.com/spreadsheets/d/17UtKDdpE58SpuHpeGu9VvnjGXFdt175D2sh35C3yS0Q/edit?gid=642078477#gid=642078477
 * Company: 
 
