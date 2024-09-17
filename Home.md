@@ -18,12 +18,13 @@
 * Link: https://aws.amazon.com/iam/features/mfa/
 * Prerequisites: phone / fido 
 * Demonstration: 
-* Deployment: 
+* Deployment: [LAB 1](https://github.com/deanbushmiller/aws-sec-e11/wiki/1-New-AWS-Account-Security)
+* [LAB 2](https://github.com/deanbushmiller/aws-sec-e11/wiki/2-Resources-&-Bastion-Host)
 * Execution - Process: 
 ## THREAT #2 Misconfiguration
 * Concept: Misconfiguration and Inadequate Change Control - The Dow Jones Watchlist database was deployed in AWS without password protection no one verify this database configuration. Actor: An authorized 3rd party vendor for Dow Jones failed to password protect an AWS-hosted Elasticsearch database belonging to Dow Jones.
 * Threat / Vulnerability: 
-* 	CWE: 16 (not specific enough)
+* CWE: 16 (not specific enough)
 * Company: Dow Jones
 * Link: https://techcrunch.com/2019/02/27/dow-jones-watchlist-leak/
 
@@ -32,7 +33,8 @@
 > * https://aws.amazon.com/config/
 > * https://aws.amazon.com/inspector/
 * Prerequisites: Understanding https://aws.amazon.com/architecture/
-* Demonstration: 
+* Demonstration: [Lab 3 Firewall](https://github.com/deanbushmiller/aws-sec-e11/wiki/3-Firewall-Labs)
+* [Monitor Lab 4](https://github.com/deanbushmiller/aws-sec-e11/wiki/4-Monitor-lab)
 * Deployment: 
 * Execution - Process: 
 
@@ -49,6 +51,7 @@
 * Link: https://www.databreachtoday.com/cox-communications-patches-newly-discovered-critical-api-bug-a-25409
 ###  SOLUTION #3: (details not covered- I am not a programmer)
 * Link https://aws.amazon.com/appsync/
+* Deployment [Vulnerability management lab](https://github.com/deanbushmiller/aws-sec-e11/wiki/5-Vulnerability-management)
 
 
 ## THREAT #4: Encryption key management / rotation
@@ -80,9 +83,7 @@ Threat / Vulnerability: Avalibility DDOS-network or application
 * 	Link: 
 * 	CWE: 
 ###  SOLUTION #5: Architecture / Monitoring / Content Delivery Network (CDN)
-
 * Links
-
 * https://aws.amazon.com/cloudfront/
 * https://aws.amazon.com/shield/
 * NOT covered Application Monitoring with Amazon CloudWatch
@@ -91,13 +92,13 @@ Threat / Vulnerability: Avalibility DDOS-network or application
 * CloudFront distributions
 * Application Load Balancers and/or Amazon API Gateway
 * Demonstration: 
-* Deployment: 
+* Deployment: [DDOS LAB](https://github.com/deanbushmiller/aws-sec-e11/wiki/6-%E2%80%90-DDOS)
 * Execution - Process: Shield Advanced includes DDoS cost protection, a safeguard from scaling charges as a result of a DDoS attack
 
 ##  THREAT #6: third-party trackers ( PII data spill w/o resolution)
 * Concept: Page # 18
 * Threat / Vulnerability: 
-* An investigation by EFF of the Ring doorbell app for Android found it to be packed with third-party trackers sending out a plethora of customers personally identifiable information (PII). Four main analytics and marketing companies: branch.io, mixpanel.com, appsflyer.com and facebook.com (even if you dont have a Facebook account) were receiving names, IP addresses, mobile network carriers, persistent identifiers, and sensor data on the devices of paying customers.
+* An investigation by EFF of the Ring doorbell app for Android found it to be packed with third-party trackers sending out a plethora of customers personally identifiable information (PII). Four main analytics and marketing companies: branch.io, mixpanel.com, appsflyer.com and facebook.com (even if you dont have a Facebook account) were receiving names, IP addresses, mobile network carriers, persistent identifiers, and sensor data on the devices of paying customers.
 * Company: Ring parent Amazon
 * Link: https://www.eff.org/deeplinks/2020/01/ring-doorbell-app-packed-third-party-trackers
 
