@@ -49,7 +49,7 @@
 * Link: https://www.databreachtoday.com/cox-communications-patches-newly-discovered-critical-api-bug-a-25409
 	CWE: ?
 
-##  SOLUTION #3: (details not covered- I am not a programmer)
+###  SOLUTION #3: (details not covered- I am not a programmer)
 * Link https://aws.amazon.com/appsync/
 
 
@@ -61,7 +61,7 @@
 * Company: Tesla
 * 	Link:https://www.osradar.com/tesla-cloud-account-data-breached/ 
 
-##  SOLUTION #4: 
+###  SOLUTION #4: 
 * Link
 * https://aws.amazon.com/kms/
 * https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingEncryption.html
@@ -81,8 +81,7 @@ Threat / Vulnerability: Avalibility DDOS-network or application
 * Company: Github
 * 	Link: 
 * 	CWE: 
-
-##  SOLUTION #5: Architecture / Monitoring / Content Delivery Network (CDN)
+###  SOLUTION #5: Architecture / Monitoring / Content Delivery Network (CDN)
 
 * Links
 
@@ -105,7 +104,7 @@ Threat / Vulnerability: Avalibility DDOS-network or application
 * Link: https://www.eff.org/deeplinks/2020/01/ring-doorbell-app-packed-third-party-trackers
 
 
-##  SOLUTION #6: (we can talk about) Amazon Macie - DLP / 
+###  SOLUTION #6: (we can talk about) Amazon Macie - DLP / 
 * Link
 * https://aws.amazon.com/blogs/industries/common-techniques-to-detect-phi-and-pii-data-using-aws-services/
 * https://aws.amazon.com/blogs/architecture/bbva-architecture-for-large-scale-macie-implementation/
@@ -123,7 +122,7 @@ Threat / Vulnerability: Avalibility DDOS-network or application
 *	Link: 
 *	CWE: 
 
-##  SOLUTION #--: 
+###  SOLUTION #--: 
 * Link
 * Prerequisites: 
 * Demonstration: 
