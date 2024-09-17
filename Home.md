@@ -36,7 +36,7 @@
 * Deployment: 
 * Execution - Process: 
 
-## THREAT #3: application programming interfaces (APIs)
+## THREAT #3: Unsafe application programming interfaces (APIs)
 * Concept: Page # 16 (Imperva - Cox is better example) 
 * Threat / Vulnerability: 
 * 	CVE: MANY 
@@ -47,8 +47,6 @@
 * Sam Curry found the vulnerability of 700 exposed APIs belonging to Cox Communications. Many of those APIs included administrative functionalities that could have allowed attackers to steal personal identifiable information, modify millions of modems, and execute commands.
 * "Each API suffered from the same permission issue," he said, adding that the flaw effectively gave threat actors the permissions of an internet service provider support team. "Replaying HTTP requests repeatedly would allow an attacker to run unauthorized commands."
 * Link: https://www.databreachtoday.com/cox-communications-patches-newly-discovered-critical-api-bug-a-25409
-	CWE: ?
-
 ###  SOLUTION #3: (details not covered- I am not a programmer)
 * Link https://aws.amazon.com/appsync/
 
