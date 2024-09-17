@@ -6,7 +6,7 @@
 ## Introduction links
 * Create CSA account and download the core document.
 ## THREAT #1: Identity & Access Management
-* Concept: Page # 8
+* **Concept:** Page # 8
 * Threat / Vulnerability: 
 > Insufficient Identity and Credential Management overprovisioned EC2 and S3 roles for WAF and storage.
 > * CWE-288: Authentication Bypass Using an Alternate Path or Channel 
