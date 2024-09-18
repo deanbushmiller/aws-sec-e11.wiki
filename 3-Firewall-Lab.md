@@ -18,6 +18,7 @@
 
 
 ## Firewall lab to add geo filtering
+* We do in class / You can test dean's firewall
 * original lab is here
 * https://aws.amazon.com/blogs/security/hands-on-walkthrough-of-the-aws-network-firewall-flexible-rules-engine/
 * From time of upload to completing creation is a 5 minute wait
