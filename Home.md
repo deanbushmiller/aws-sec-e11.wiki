@@ -28,33 +28,17 @@
 * Company: Dow Jones
 * Link: https://techcrunch.com/2019/02/27/dow-jones-watchlist-leak/
 
-### SOLUTION #2: Change control practices, baseline configuration, best practices. Can you test for these flaws across entire environment? 
+### SOLUTION #2A: Change control practices, baseline configuration, best practices. Can you test for these flaws across entire environment? 
 * Link:
 > * https://aws.amazon.com/config/
 > * https://aws.amazon.com/inspector/
 * Prerequisites: Understanding https://aws.amazon.com/architecture/
 * Demonstration: [Lab 3 Firewall](https://github.com/deanbushmiller/aws-sec-e11/wiki/3-Firewall-Labs)
 * [Monitor Lab 4](https://github.com/deanbushmiller/aws-sec-e11/wiki/4-Monitor-lab)
-* Deployment: 
-* Execution - Process: 
+### SOLUTION #2B: Vulnerability Management
+Demonstration: [5 Vulnerability Management Lab](https://github.com/deanbushmiller/aws-sec-e11/wiki/5-Vulnerability-Management-Lab)
 
-## THREAT #3: Unsafe application programming interfaces (APIs)
-* Concept: Page # 16 (Imperva - Cox is better example) 
-* Threat / Vulnerability: 
-* 	CVE: MANY 
-* https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&query=application+programming+interface&search_type=all
-* 	CWE CATEGORY: 7PK - API Abuse
-* 	CWE-749: Exposed Dangerous Method or Function	
-* Company: Cox Communications
-* Sam Curry found the vulnerability of 700 exposed APIs belonging to Cox Communications. Many of those APIs included administrative functionalities that could have allowed attackers to steal personal identifiable information, modify millions of modems, and execute commands.
-* "Each API suffered from the same permission issue," he said, adding that the flaw effectively gave threat actors the permissions of an internet service provider support team. "Replaying HTTP requests repeatedly would allow an attacker to run unauthorized commands."
-* Link: https://www.databreachtoday.com/cox-communications-patches-newly-discovered-critical-api-bug-a-25409
-###  SOLUTION #3: (details not covered- I am not a programmer)
-* Link https://aws.amazon.com/appsync/
-* Deployment [Vulnerability management lab](https://github.com/deanbushmiller/aws-sec-e11/wiki/5-Vulnerability-management)
-
-
-## THREAT #4: Encryption key management / rotation
+## THREAT #3: Encryption key management / rotation
 * Concept: Page # 22
 * Threat / Vulnerability: 
 * Insufficient credential management and effective encryption measures facilitated lateral movement across the network.
@@ -62,7 +46,7 @@
 * Company: Tesla
 * 	Link:https://www.osradar.com/tesla-cloud-account-data-breached/ 
 
-###  SOLUTION #4: 
+###  SOLUTION #3: 
 * Which is best for Tesla? (Read and vote next)
 * AWS Systems Manager Parameter Store
 > https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html
