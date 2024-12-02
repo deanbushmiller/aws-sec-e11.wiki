@@ -59,7 +59,7 @@ Demonstration: [5 Vulnerability Management Lab](https://github.com/deanbushmille
 * Concept: Page # 14
 * The actor used a technique known as Memcrashing to create a DDoS attack. Memcrashin exploits memcached database servers  open to the public internet with no authentication. 
 * DDOS amplification: actor sends a 203-byte request database command to an open memcached server, sets the spoofs SRC address to Github. The database responds 50,000 times the amount of data it received in the command  a 203-byte request results in a 100MB response. Github Inbound network traffic peaked at 1.35Tbps
-Threat / Vulnerability: Avalibility DDOS-network or application
+Threat / Vulnerability: Availability DDOS-network or application
 * 	CWE: CWE-406: Insufficient Control of Network Message Volume (Network Amplification)
 * Company: Github
 * 	Link: 
